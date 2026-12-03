@@ -15,6 +15,7 @@ require (
 	github.com/dimmerz92/go-lucide-icons v1.15.0
 	github.com/go-co-op/gocron/v2 v2.19.1
 	github.com/go-echarts/go-echarts/v2 v2.7.0
+	github.com/go-ldap/ldap/v3 v3.4.8
 	github.com/go-passwd/validator v0.0.0-20250407044832-c284a2f4d990
 	github.com/go-playground/form/v4 v4.3.0
 	github.com/go-playground/validator/v10 v10.30.1
@@ -74,7 +75,6 @@ require (
 	github.com/gabriel-vasile/mimetype v1.4.13 // indirect
 	github.com/go-asn1-ber/asn1-ber v1.5.5 // indirect
 	github.com/go-jose/go-jose/v4 v4.1.3 // indirect
-	github.com/go-ldap/ldap/v3 v3.4.8 // indirect
 	github.com/go-openapi/inflect v0.21.5 // indirect
 	github.com/go-playground/locales v0.14.1 // indirect
 	github.com/go-playground/universal-translator v0.18.1 // indirect
@@ -137,6 +137,6 @@ require (
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
 
-replace github.com/open-uem/nats => github.com/Devority/nats v0.11.1-0.20261203215423-e38e0084ccc5
+replace github.com/open-uem/nats => github.com/Devority/nats v0.11.1-0.20261203215941-78c6e0ffa0fc
 
 replace github.com/open-uem/ent => github.com/Devority/ent v0.0.0-20261203215218-c3268f27cb8e
