@@ -53,6 +53,8 @@ func (h *Handler) Register(e *echo.Echo, registerRateLimit float64) {
 	e.POST("/tenant/:tenant/agents/enable", h.AgentsEnable, h.IsAuthenticated)
 	e.GET("/tenant/:tenant/agents/disable", h.AgentsDisable, h.IsAuthenticated)
 	e.POST("/tenant/:tenant/agents/disable", h.AgentsDisable, h.IsAuthenticated)
+	e.GET("/tenant/:tenant/agents/delete", h.AgentsDelete, h.IsAuthenticated)
+	e.POST("/tenant/:tenant/agents/delete", h.AgentsDelete, h.IsAuthenticated)
 	e.GET("/tenant/:tenant/agents/:uuid/delete", h.AgentDelete, h.IsAuthenticated)
 	e.GET("/tenant/:tenant/agents/:uuid/disable", h.AgentDisable, h.IsAuthenticated)
 	e.GET("/tenant/:tenant/agents/:uuid/admit", h.AgentAdmit, h.IsAuthenticated)
